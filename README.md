@@ -1,4 +1,4 @@
-# 🌌 HorizonPredict: S\&P 500 Financial Health Predictor
+# 🌌 HorizonPredict — AI-Powered Investment Risk Predictor
 
 *AI-Powered Investment Risk Assessment*
 
