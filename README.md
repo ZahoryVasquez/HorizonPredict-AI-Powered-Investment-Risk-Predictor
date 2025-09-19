@@ -52,7 +52,7 @@ Steps performed:
 
   * Technical: `price_momentum`, `volume_ma`, `volume_ratio`.
   * Composite scores: `composite_score`.
-  * Financial ratios: `PE_Ratio`, `PB_Ratio`, `ROE`, `ROA`, `Debt_to_Equity`, `Current_Ratio`.
+  * Financial ratios (from Yahoo Finance): `PE_Ratio`, `PB_Ratio`, `ROE`, `ROA`, `Debt_to_Equity`, `Current_Ratio`.
 
 * **Outlier Cleaning:**
 
