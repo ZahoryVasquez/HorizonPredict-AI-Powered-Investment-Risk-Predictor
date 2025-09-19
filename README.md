@@ -28,12 +28,10 @@ Develop an AI-powered **investment assistant** that predicts stock return probab
   * `1` → Expected **positive return** (above the median for that horizon).
   * `0` → Expected **non-positive return** (below or equal to the median).
 * Evaluate different models (**Logistic Regression, Random Forest, LightGBM**) and identify the **best-performing predictive model**.
-
   * Logistic Regression → discarded early (low accuracy).
   * Random Forest → initially promising but suffered from **overfitting**, even after tuning.
   * LightGBM → after scaling + hyperparameter tuning with **Optuna**, it became the **best-performing model across all horizons**.
 * **Bot Integration:** Build a bot that allows users to select a stock and horizon (short/medium/long) and receive predicted probabilities and binary risk signals.
-* Enrich data and apply audit-style feature engineering to enhance prediction quality.
 
 ---
 
