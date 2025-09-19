@@ -31,7 +31,7 @@ Develop an AI-powered **investment assistant** that predicts stock return probab
   * Logistic Regression → discarded early (low accuracy).
   * Random Forest → initially promising but suffered from **overfitting**, even after tuning.
   * LightGBM → after scaling + hyperparameter tuning with **Optuna**, it became the **best-performing model across all horizons**.
-* **Bot Integration:** Build a bot that allows users to select a stock and horizon (short/medium/long) and receive predicted probabilities and binary risk signals.
+* **Bot Integration:** Build investment risk bot core functionality that allows users to select a stock and horizon (short/medium/long) and receive predicted probabilities and binary risk signals
 
 ---
 
@@ -128,7 +128,7 @@ Highlights:
 * Add **macroeconomic indicators** to capture market context.
 * Explore **deep learning models** (LSTMs, Transformers).
 * Improve interpretability with **SHAP values**.
-* Build an **interactive dashboard/web app** for real-time predictions.
+* Implementation of user interface using Streamlit to provide an interactive web application for the investment risk bot
 
 ---
 
